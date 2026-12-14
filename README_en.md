@@ -1,6 +1,14 @@
-# [2026 Meta Account Enforcement Record] Threads Disabled, Followed by Instagram and Facebook; IG/FB Restored, Threads Still Disabled
+# 2026 Meta Account Suspensions, Recovery and Facebook Page Messaging Restrictions
 
 [繁體中文](README.md)&nbsp;&nbsp;|&nbsp;&nbsp;English
+
+## Status as of December 15, 2026
+
+| Service or feature | What I confirmed |
+|---|---|
+| [Threads](#threads-follow-up-and-recovery) | I found my profile in search again on December 13. I can now log in, browse and publish posts. |
+| Instagram and personal Facebook account | Both were restored on August 26. Threads still showed my profile as disabled that day. |
+| [Facebook Page messaging](#facebook-page-messaging-restriction) | On November 16, the Page could receive messages but we could not reply manually. I confirmed replies worked again on December 14. |
 
 > This repository documents the second major Meta account-enforcement incident I experienced, together with the appeal, government, data-access, and legal channels I actually tried.
 >
@@ -118,33 +126,48 @@ Facebook explicitly stated that it was suspended because of the linked Instagram
 - **August 29, 2026 — Law firm agreed to send a corrected letter**  
   I asked counsel to update the letter to reflect the current facts, including that Instagram and Facebook had returned before the original letter reached Meta while Threads remained disabled. Counsel stated that an updated letter would be sent.
 
+  At that point, I wanted a manual review of Threads, confirmation of any remaining IG/FB restrictions and correction of any inaccurate records that could affect my accounts in the future. I also wanted to clarify with counsel how the terms of the original letter applied given that IG/FB had returned before delivery.
+
+### Threads Follow-up and Recovery
+
+- **Late August 2026 — A new request for my Threads data**<br>
+  The June case had closed and I still could not download my data from Threads. I filed a separate data-access request with Privacy Operations and supplied the account details they requested.
+
+- **September 4, 2026 (U.S. local time) — An agent collected the corrected letter**<br>
+  USPS recorded “Delivered to Agent, Picked up at USPS.” The tracking record confirms delivery to an agent. It does not show whether Meta reviewed the case.
+
+- **September–October 2026 — Following up on the account**<br>
+  A separate reply on September 8 covered only Facebook login and data export. When I checked with counsel in October, I still had no review outcome from Meta about Threads.
+
+- **December 13, 2026 — I found my Threads profile in search again**<br>
+  This was **212 days** after the suspension on May 15. I do not know exactly when Meta restored the profile.
+
+- **December 15, 2026 — I confirmed that Threads was working again**<br>
+  By the time I updated this record, I could log in, browse and publish posts. Meta has not explained which, if any, of my requests led to the recovery.
+
 ---
 
-## Status as of August 29, 2026
+## Facebook Page Messaging Restriction
 
-| Platform or matter | Status |
+**On November 16, 2026, I noticed that customers could message the Page, but we could not reply manually.** My last recorded successful reply was at 11:40 p.m. on November 15 (Taiwan time). My personal Facebook account worked normally. Other administrators could also open the Page inbox but could not reply. Automated replies were still working when I first noticed the problem.
+
+| Interface | What I saw |
 |---|---|
-| Instagram | **Restored August 26, 2026** |
-| Facebook | **Restored August 26, 2026** |
-| Threads | **Still disabled** |
-| Possible internal restrictions or inaccurate IG/FB records | Unknown |
-| Original U.S. demand letter | Mailed but not yet delivered; factual updates were later provided to counsel |
-| Updated demand letter | Counsel stated that an updated version would be sent |
-| Most likely route that led to IG/FB restoration | **Instagram Privacy Operations/data-access process (reasonable inference; not confirmed in writing by Meta)** |
+| Meta Business Suite on the web | A prompt asked me to confirm my identity to send messages. It said Meta had detected unusual activity and restricted some actions. |
+| Messenger mobile app | Tapping “Continue” often did nothing. When the video selfie flow opened, submitting it sometimes took me back to the instructions or the conversation without showing a result. |
+| Meta Business Suite mobile app | I saw no verification prompt. The app reported a delivery failure when I tried to reply. |
 
-The current objectives are:
+**On November 17, an administrator received confirmation of successful verification, but Page replies still failed.** For one account, Facebook said it could not confirm the administrator’s identity after a driver’s license was submitted. The notice gave no reason. Another administrator account received two successful verification notices. When we tested sending a reply as the Page, it still failed.
 
-1. Restore and manually review the still-disabled Threads profile.
-2. Confirm that Instagram and Facebook were fully restored with no active restrictions.
-3. Where possible, correct or remove inaccurate enforcement history, Account Integrity flags, strikes, risk signals, or other erroneous internal records.
-4. Prevent inaccurate 2025 or 2026 records from continuing to trigger future cross-platform enforcement.
-5. Clarify with counsel how the relevant language in the original letter applies when the accounts were independently restored before Meta received the letter.
+On November 17, I sent Meta Pro the requested screen recording in several parts. It showed the verification process and what happened after submission. On November 18, support said there was no appeal channel for this issue, referred me to “Report a Problem” in the app and closed the case. On November 19, another video selfie submission took me straight back to the conversation without showing a result. I kept a LINE Official Account as a backup contact channel during the interruption.
+
+**On December 14, I confirmed that I could reply as the Page again.** That was **28 days** after November 16, or day 29 counting November 16 as day one. Meta did not explain when or why the restriction ended. This one case cannot establish a standard waiting period or a link to my Threads profile reappearing in search the day before.
 
 ---
 
-## Publicly Documenting an Ongoing U.S. Attorney Engagement
+## Publicly Documenting the U.S. Attorney Engagement
 
-The attorney engagement, corrected letter, and Threads follow-up remain ongoing. A public README may record dates, account status, and events I personally observed, but it should use neutral and verifiable language. Unconfirmed inferences should not be presented as attorney misconduct, a guarantee, or a legal conclusion.
+I have limited this public account to dates, account status and outcomes I could verify. I know when the letter was delivered and when I noticed that access had returned. Whether the letter contributed to recovery remains unknown.
 
 To reduce the risk of affecting the engagement or waiving privilege, the public version should not upload or reproduce:
 
@@ -167,13 +190,14 @@ California Evidence Code §954 generally protects confidential lawyer-client com
 | Threads in-app appeal | Unavailable; no usable appeal button |
 | Threads appeal form | Unavailable; displayed final decision or more-than-30-days message |
 | Instagram/Threads “Report a Problem” | Technical reports could be submitted, but no confirmed Threads human review resulted |
-| Threads Privacy Operations | Confirmed Community Standards disabling, redirected to the unusable app flow, then closed the matter |
-| Meta Verified/Meta Pro | Human support stated that it lacked Threads enforcement tools and could not escalate the case |
+| Threads Privacy Operations | In June, the team confirmed the Community Standards decision, redirected me to the unusable app flow and closed the case. I cannot tell whether a separate data-access request in late August contributed to the December recovery. |
+| Meta Verified/Meta Pro (Threads) | Human support stated that it lacked Threads enforcement tools and could not escalate the case |
+| Meta Pro (Page messaging) | Support requested a recording of the verification process, said there was no appeal channel and directed me to the in-app reporting tool before closing the case. |
 | Oversight Board | The system indicated that account-restriction removal was outside its scope |
 | Taiwan Ministry of Digital Affairs | Formally referred the matter to Facebook Taiwan but lacked authority to order restoration or obtain an individual timeline |
 | EU DSA/ADR | The dispute type might fit, but a Taiwan-based user does not gain eligibility by using a VPN or false EU location |
 | Instagram Privacy Operations | Entered account identification and phone-ownership verification; IG/FB returned shortly afterward, making this the most plausible recovery route, though Meta did not confirm causation |
-| U.S. demand letter | Created a formal legal record; original information required correction, and the Threads outcome remains pending |
+| U.S. demand letter | IG/FB returned before the original letter arrived. An agent collected the corrected letter on September 4. Its role in the Threads recovery is unknown. |
 
 ---
 
@@ -187,14 +211,16 @@ California Evidence Code §954 generally protects confidential lawyer-client com
 - Instagram and Facebook were restored on August 26, 2026.
 - IG/FB restoration occurred before the original demand letter reached Meta.
 - Before restoration, Instagram Privacy Operations had entered account-identification and phone-ownership verification.
-- Threads remained disabled after IG/FB returned.
+- Threads was still disabled when IG/FB returned on August 26. In December I confirmed that I could log in, browse and post on Threads.
+- Page replies still failed after an administrator received successful verification notices. I confirmed that replies worked again on December 14.
 
 ### Not confirmed
 
 - Which automated system, content item, or risk signal caused the original Threads disabling.
 - Whether Instagram Privacy Operations directly restored IG/FB. It is the most plausible explanation from the timeline, but Meta did not confirm it in writing.
 - Whether the Ministry referral caused any internal Meta review.
-- Whether the demand letter will restore Threads or correct internal enforcement history.
+- Which request, if any, led to the Threads recovery and whether Meta corrected any internal enforcement records.
+- What triggered the Page messaging restriction, when it began and ended, or whether it was related to the earlier personal account suspensions.
 - Whether IG/FB still carry strikes, flags, or risk signals that are not visible in the user interface.
 
 ---
@@ -226,6 +252,8 @@ If one Facebook account is the only administrator of a Page or group, account en
 Do not create duplicate standalone personal accounts in violation of platform rules merely for backup. Additional Facebook profiles under the same Facebook account are also not independent disaster recovery: an account-level deactivation may affect every profile under that account.
 
 Backup access is not a way to evade an enforcement decision. Its purpose is to prevent a legitimate Page or group from becoming inaccessible when one administrator loses account access.
+
+In November, several administrators could open the inbox, but none of us could reply manually. If customers rely on Page messaging, publish an alternative contact method in advance. After receiving a verification notice, test whether you can actually send a reply as the Page.
 
 - [Meta Help: About Facebook Page access](https://www.facebook.com/help/289207354498410/)
 - [Meta Help: Account deactivation affects all profiles under the account](https://www.facebook.com/help/173842726002516/)
@@ -416,6 +444,8 @@ I cannot determine whether this involved facial/profile-image matching, a verifi
 - attorney scope, payment, demand-letter, mailing, and correction records;
 - public profile and Account Status screens before and after restoration; and
 - Meta Verified subscription receipts and payment history.
+
+Record when you first find the profile in search again and when you confirm you can log in and post. For Page messaging, keep the time of the last successful reply before the restriction, screenshots of errors in each interface, verification notices and the time of the first successful reply after recovery.
 
 Before publishing anything, redact phone numbers, email addresses, home addresses, identity documents, complete case numbers, wire information, tracking numbers, phone bills, signatures, and personal data from legal documents. Keep unredacted originals only in encrypted local backups or access-controlled private storage.
 
