@@ -6,7 +6,7 @@
 
 | Service or feature | What I confirmed |
 |---|---|
-| [Threads](#threads-follow-up-and-recovery) | I found my profile in search again on December 13. I can now log in, browse and publish posts. |
+| [Threads](#threads-follow-up-and-recovery) | My Meta account still showed Threads as disabled on December 10. On December 13, I found my profile in search again, logged in, published a post and sent a direct message. |
 | Instagram and personal Facebook account | Both were restored on August 26. Threads still showed my profile as disabled that day. |
 | [Facebook Page messaging](#facebook-page-messaging-restriction) | On November 16, the Page could receive messages but we could not reply manually. I confirmed replies worked again on December 14. |
 
@@ -139,11 +139,22 @@ Facebook explicitly stated that it was suspended because of the linked Instagram
 - **September–October 2026 — Following up on the account**<br>
   A separate reply on September 8 covered only Facebook login and data export. When I checked with counsel in October, I still had no review outcome from Meta about Threads.
 
-- **December 13, 2026 — I found my Threads profile in search again**<br>
-  This was **212 days** after the suspension on May 15. I do not know exactly when Meta restored the profile.
+- **December 10, 2026 — Checking my Meta account**<br>
+  My Meta account still listed my Threads profile as disabled.
 
-- **December 15, 2026 — I confirmed that Threads was working again**<br>
-  By the time I updated this record, I could log in, browse and publish posts. Meta has not explained which, if any, of my requests led to the recovery.
+- **December 13, 2026 — I confirmed that Threads was working again**<br>
+  As soon as I found my Threads profile in search again, I tried logging in, publishing a post and sending a direct message. All three worked. I confirmed access **212 days** after the suspension on May 15. Meta has not explained exactly when or why it restored the profile.
+
+#### Views Reported in Threads Insights
+
+| Date | Reported views |
+|---|---:|
+| December 4, 2026 | 1 |
+| December 11, 2026 | 10 |
+| December 12, 2026 | 936 |
+| December 13, 2026 | 369 |
+
+My Meta account still showed Threads as disabled on December 10, yet Insights recorded a view as early as December 4 and 936 views on December 12. I cannot verify the accuracy of these counts or use them to determine when my profile became publicly visible again or when I regained the ability to log in.
 
 ---
 
@@ -211,7 +222,7 @@ California Evidence Code §954 generally protects confidential lawyer-client com
 - Instagram and Facebook were restored on August 26, 2026.
 - IG/FB restoration occurred before the original demand letter reached Meta.
 - Before restoration, Instagram Privacy Operations had entered account-identification and phone-ownership verification.
-- Threads was still disabled when IG/FB returned on August 26. In December I confirmed that I could log in, browse and post on Threads.
+- My Meta account still showed Threads as disabled on December 10. On December 13, I logged in, published a post and sent a direct message on Threads. I have also confirmed that browsing works normally.
 - Page replies still failed after an administrator received successful verification notices. I confirmed that replies worked again on December 14.
 
 ### Not confirmed
