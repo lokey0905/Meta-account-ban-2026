@@ -2,7 +2,7 @@
 
 [繁體中文](README.md)&nbsp;&nbsp;|&nbsp;&nbsp;English
 
-## Status as of December 15, 2026
+## Status as of December 16, 2026
 
 | Service or feature | What I confirmed |
 |---|---|
@@ -130,20 +130,26 @@ Facebook explicitly stated that it was suspended because of the linked Instagram
 
 ### Threads Follow-up and Recovery
 
-- **Late August 2026 — A new request for my Threads data**<br>
-  The June case had closed and I still could not download my data from Threads. I filed a separate data-access request with Privacy Operations and supplied the account details they requested.
+- **August 28, 2026 — Following up on Instagram and a separate Threads request**<br>
+  I cited the original privacy case number when I asked Meta Support about the status of my restored Instagram account. That evening I received a reply to a separate request to download my Threads data. I later supplied the account details the team requested. This Threads request had a different case number.
 
 - **September 4, 2026 (U.S. local time) — An agent collected the corrected letter**<br>
   USPS recorded “Delivered to Agent, Picked up at USPS.” The tracking record confirms delivery to an agent. It does not show whether Meta reviewed the case.
 
-- **September–October 2026 — Following up on the account**<br>
-  A separate reply on September 8 covered only Facebook login and data export. When I checked with counsel in October, I still had no review outcome from Meta about Threads.
+- **September 8, 2026 — Raising the Threads issue in the original IG/FB privacy case**<br>
+  Privacy Operations said I should be able to log into Facebook and access my information. I replied that I could also log into my linked Instagram account, but my Threads profile was still disabled and I could not reach its settings or download my data. I asked the team to help me access my Threads data, including restoring the profile if necessary.
+
+- **October 2026 — Checking with counsel**<br>
+  At that point, I still had no review outcome from Meta about Threads.
 
 - **December 10, 2026 — Checking my Meta account**<br>
   My Meta account still listed my Threads profile as disabled.
 
 - **December 13, 2026 — I confirmed that Threads was working again**<br>
   As soon as I found my Threads profile in search again, I tried logging in, publishing a post and sending a direct message. All three worked. I confirmed access **212 days** after the suspension on May 15. Meta has not explained exactly when or why it restored the profile.
+
+- **December 16, 2026 — Privacy Operations confirmed I should have access to Threads**<br>
+  The team said I should be able to log into my Threads profile and access my information. They also provided instructions for exporting my data. The case number matched the one I cited when asking about Instagram on August 28 and the one in the September 8 exchange.
 
 #### Views Reported in Threads Insights
 
@@ -201,13 +207,13 @@ California Evidence Code §954 generally protects confidential lawyer-client com
 | Threads in-app appeal | Unavailable; no usable appeal button |
 | Threads appeal form | Unavailable; displayed final decision or more-than-30-days message |
 | Instagram/Threads “Report a Problem” | Technical reports could be submitted, but no confirmed Threads human review resulted |
-| Threads Privacy Operations | In June, the team confirmed the Community Standards decision, redirected me to the unusable app flow and closed the case. I cannot tell whether a separate data-access request in late August contributed to the December recovery. |
+| Separate Threads data-access requests | In June, the team directed me back to the unusable in-app review process and closed the case. The Threads reply I received on the evening of August 28 carried a different case number from the December 16 reply. |
 | Meta Verified/Meta Pro (Threads) | Human support stated that it lacked Threads enforcement tools and could not escalate the case |
 | Meta Pro (Page messaging) | Support requested a recording of the verification process, said there was no appeal channel and directed me to the in-app reporting tool before closing the case. |
 | Oversight Board | The system indicated that account-restriction removal was outside its scope |
 | Taiwan Ministry of Digital Affairs | Formally referred the matter to Facebook Taiwan but lacked authority to order restoration or obtain an individual timeline |
 | EU DSA/ADR | The dispute type might fit, but a Taiwan-based user does not gain eligibility by using a VPN or false EU location |
-| Instagram Privacy Operations | Entered account identification and phone-ownership verification; IG/FB returned shortly afterward, making this the most plausible recovery route, though Meta did not confirm causation |
+| Instagram Privacy Operations (original IG/FB case) | IG/FB returned shortly after the team began verifying my account and phone ownership. I asked about Threads in the same case on September 8 and received a reply about Threads login and data access on December 16. |
 | U.S. demand letter | IG/FB returned before the original letter arrived. An agent collected the corrected letter on September 4. Its role in the Threads recovery is unknown. |
 
 ---
@@ -223,6 +229,7 @@ California Evidence Code §954 generally protects confidential lawyer-client com
 - IG/FB restoration occurred before the original demand letter reached Meta.
 - Before restoration, Instagram Privacy Operations had entered account-identification and phone-ownership verification.
 - My Meta account still showed Threads as disabled on December 10. On December 13, I logged in, published a post and sent a direct message on Threads. I have also confirmed that browsing works normally.
+- The December 16 reply about Threads carried the same case number as the earlier Instagram and Facebook privacy correspondence.
 - Page replies still failed after an administrator received successful verification notices. I confirmed that replies worked again on December 14.
 
 ### Not confirmed
@@ -230,7 +237,7 @@ California Evidence Code §954 generally protects confidential lawyer-client com
 - Which automated system, content item, or risk signal caused the original Threads disabling.
 - Whether Instagram Privacy Operations directly restored IG/FB. It is the most plausible explanation from the timeline, but Meta did not confirm it in writing.
 - Whether the Ministry referral caused any internal Meta review.
-- Which request, if any, led to the Threads recovery and whether Meta corrected any internal enforcement records.
+- Whether Privacy Operations helped restore Threads or simply checked and reported its status after access had returned. Meta also did not say whether it corrected any internal enforcement records.
 - What triggered the Page messaging restriction, when it began and ended, or whether it was related to the earlier personal account suspensions.
 - Whether IG/FB still carry strikes, flags, or risk signals that are not visible in the user interface.
 
@@ -291,11 +298,9 @@ Account identifiers, dates, affected platforms, and prior incidents may need cor
 
 ### 9. A reasonable inference is not the same as official confirmation
 
-IG/FB returned shortly after Privacy Operations entered identification and phone-ownership verification, and before the lawyer's letter reached Meta. The privacy request is therefore the most plausible recovery route.
+IG/FB returned shortly after Privacy Operations began checking my account details and phone ownership. The original demand letter was still in transit. Given the timing, I consider the privacy request the most likely explanation for those two accounts returning.
 
-A precise public description is:
-
-> My accounts were restored shortly after the Instagram Privacy Operations/data-access matter entered ownership verification. Based on timing, that process likely triggered internal handling, but Meta did not formally confirm the reason for restoration.
+For Threads, the evidence comes from the correspondence in that same case. I specifically asked for help accessing my Threads data on September 8 and received a reply addressing that request on December 16. **I suspect Privacy Operations may have helped restore access to all three services.** I had already logged into Threads three days before the reply arrived. The email leaves open what actions the team took and when, and whether the demand letter or other efforts contributed to the recovery.
 
 One case should not be generalized into a promise that submitting a privacy form will always unlock an account.
 
